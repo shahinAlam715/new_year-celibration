@@ -19,7 +19,7 @@ a {
 .imgh5h2 {
   margin: 64px 0;
   padding: 40px 0;
-  background-image: url(/images/newyear.png);
+  background-image: url(../images/newyear.png);
   height: 600px;
 }
 .imgh5h2 h5 {
@@ -79,7 +79,7 @@ a {
 .contentimg {
   display: flex;
   justify-content: space-between;
-  background-image: url(/images/Vectorrr.png);
+  background-image: url(../images/Vectorrr.png);
   padding: 20px;
   margin: 20px 0;
   align-items: center;
